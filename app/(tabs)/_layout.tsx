@@ -5,12 +5,14 @@ import { HapticTab } from '@/components/haptic-tab';
 import { IconSymbol } from '@/components/ui/icon-symbol';
 import { Colors } from '@/constants/theme';
 import { useColorScheme } from '@/hooks/use-color-scheme';
+import { BottomSheetModalProvider } from '@gorhom/bottom-sheet';
 
 export default function TabLayout() {
   const colorScheme = useColorScheme();
 
   return (
-    <Tabs
+    <BottomSheetModalProvider>
+      <Tabs
       screenOptions={{
         tabBarActiveTintColor: Colors[colorScheme ?? 'light'].tint,
         headerShown: false,
@@ -30,6 +32,16 @@ export default function TabLayout() {
           tabBarIcon: ({ color }) => <IconSymbol size={28} name="paperplane.fill" color={color} />,
         }}
       />
+      <Tabs.Screen
+        name="Two"
+        options={{
+          title:"Two",
+          tabBarIcon:({color})=> <IconSymbol size={28} name="paperclip.circle.fill" color={color} />
+        }}
+      />
+
     </Tabs>
-  );
+
+    </BottomSheetModalProvider>
+      );
 }

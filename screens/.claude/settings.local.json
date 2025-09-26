@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/adity/Documents/Bhoruka/native-app/dealer-app/**)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

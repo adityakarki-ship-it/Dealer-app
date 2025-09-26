@@ -1,6 +1,6 @@
-import React, { useEffect } from 'react';
+import SplashScreen from '@/screens/SplashScreen';
 import { router } from 'expo-router';
-import SplashScreen from '@/screens/Splash-Screen';
+import React, { useEffect } from 'react';
 
 export default function InitialSplashScreen() {
   useEffect(() => {
